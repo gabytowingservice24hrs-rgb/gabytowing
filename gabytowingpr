@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gaby Towing | 24/7</title>
+<style>
+body{margin:0;font-family:Arial;background:#0d0d0d;color:white;text-align:center}
+header{background:linear-gradient(90deg,#ff4d00,#ff9900);padding:20px}
+h1{color:#ff6a00}
+.btn{display:inline-block;margin:15px;padding:18px 30px;
+background:linear-gradient(90deg,#ff4d00,#ff9900);
+color:white;text-decoration:none;font-weight:bold;
+border-radius:40px;font-size:20px}
+.section{padding:40px 20px}
+.card{background:#1a1a1a;margin:20px;padding:20px;border-radius:15px}
+</style>
+</head>
+<body>
+
+<header>
+<h1>GABY TOWING</h1>
+<p>Grúas y Asistencia en Carretera 24/7</p>
+</header>
+
+<div class="section">
+<a class="btn" href="tel:7873970383">📞 Llamar (787) 397-0383</a>
+<br>
+<a class="btn" href="tel:7876426318">📞 Llamar (787) 642-6318</a>
+</div>
+
+<div class="section">
+<div class="card">
+<h2>Servicios</h2>
+<p>🚗 Grúas para autos</p>
+<p>🚛 Grúas para camiones</p>
+<p>🏗 Transporte de maquinaria pesada</p>
+<p>⚡ Asistencia en carretera 24/7</p>
+</div>
+
+<div class="card">
+<h2>¿Por qué elegirnos?</h2>
+<p>✔ Más de 20 años de experiencia</p>
+<p>✔ Operadores certificados</p>
+<p>✔ Cobertura en toda Puerto Rico</p>
+</div>
+</div>
+
+</body>
+</html>
